@@ -85,4 +85,4 @@ Run `3_models_Comparision.py` to generate a side-by-side comparison table and ba
 
 ## License
 
-This project is available for personal and educational use. Add a license of your choice (e.g. MIT) if you plan to open-source it.
+This project is available for personal and educational use.
